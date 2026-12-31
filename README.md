@@ -11,7 +11,9 @@ I’m also working on **Aksharam**, a research project exploring how byte-level 
 ### GitHub activity
 
 <!-- calendar -->
-[Personal](https://github.com/Noel9907) · [Work](https://github.com/noel-invsto)
+[@Noel9907](https://github.com/Noel9907) · [@noel-invsto](https://github.com/noel-invsto)
+
+![1,275 combined contributions over 365 days ending 2026-12-30](./activity.svg)
 <!-- /calendar -->
 
 Daily counts from both public profile calendars, including any private activity shared as anonymous counts. The same event can appear on both accounts.
