@@ -1,7 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 246" font-family="Arial,sans-serif" fill="#aab9cb" font-size="13">
-<rect width="920" height="246" rx="15" fill="#0d1521"/>
-<text x="24" y="37" font-size="22" fill="#f0f6fc" font-weight="bold">1,275 contributions</text>
-<text x="895" y="36" text-anchor="end">31 Dec 2025 – 30 Dec 2026 · UTC</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 290" font-family="Arial,sans-serif" fill="#aab9cb" font-size="13">
+<rect width="920" height="290" rx="15" fill="#0d1521"/>
+<text x="24" y="83">Combined activity · 31 Dec 2025 – 30 Dec 2026 UTC</text>
+<text x="24" y="45" font-size="25" font-weight="bold" fill="#f0f6fc">Personal · 240</text>
+<text x="330" y="45" font-size="25" font-weight="bold" fill="#f0f6fc">Work · 1,035</text>
+<text x="636" y="45" font-size="25" font-weight="bold" fill="#f0f6fc">Combined · 1,275</text>
+<g transform="translate(0 44)">
 <rect x="60" y="124" width="13" height="13" rx="3" fill="#128464"><title>2025-12-31 · 4</title></rect>
 <text x="60" y="65">Jan</text>
 <rect x="60" y="140" width="13" height="13" rx="3" fill="#128464"><title>2026-01-01 · 4</title></rect>
@@ -382,11 +385,10 @@
 <rect x="892" y="92" width="13" height="13" rx="3" fill="#222f40"><title>2026-12-28 · 0</title></rect>
 <rect x="892" y="108" width="13" height="13" rx="3" fill="#73f1b6"><title>2026-12-29 · 37</title></rect>
 <rect x="892" y="124" width="13" height="13" rx="3" fill="#73f1b6"><title>2026-12-30 · 16</title></rect>
-<text x="24" y="221" fill="#dce7f3">Personal · 240</text>
-<text x="194" y="221" fill="#dce7f3">Work · 1,035</text>
+<text x="24" y="221">Contributions per day</text>
 <rect x="568" y="210" width="13" height="13" rx="3" fill="#222f40"/><text x="587" y="221">0</text>
 <rect x="636" y="210" width="13" height="13" rx="3" fill="#105747"/><text x="655" y="221">1–2</text>
 <rect x="704" y="210" width="13" height="13" rx="3" fill="#128464"/><text x="723" y="221">3–5</text>
 <rect x="772" y="210" width="13" height="13" rx="3" fill="#25b584"/><text x="791" y="221">6–9</text>
 <rect x="840" y="210" width="13" height="13" rx="3" fill="#73f1b6"/><text x="859" y="221">10+</text>
-</svg>
+</g></svg>
