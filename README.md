@@ -15,5 +15,5 @@ This calendar adds my personal and work activity, including anonymized private c
 <!-- calendar -->
 **Personal** [@Noel9907](https://github.com/Noel9907) · **Work** [@noel-invsto](https://github.com/noel-invsto)
 
-![1,275 combined contributions over 365 days ending 2026-12-30](./activity.svg)
+![1,280 combined contributions over 365 days ending 2026-12-31](./activity.svg)
 <!-- /calendar -->
